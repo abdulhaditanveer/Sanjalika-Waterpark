@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sanjalika Water Park</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Animate.css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+<!-- AOS (Animate On Scroll) -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+  <body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="./img/Sanjalika Water Park logo.png" alt="Logo">
+      <h1>Sanjalika Water Park</h1>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="thepark.html">The Park</a></li>
+      <li><a href="rides.html">Rides</a></li>
+      <li><a href="resort.html">Resort</a></li>
+      <li><a href="facilities.html">Facilities</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <br>
+
+   <!-- Home Section -->
+    <section id="home" aria-label="Welcome section">
+        <h2>Welcome to SANJALIKA WATER PARK</h2>
+        <p>Experience thrills and fun at the largest cave and swimming pool area with the latest water rides decorated with mermaids and statues for a magical adventure!</p>
+
+        <!-- Booking and Timing -->
+        <div id="booking-form" aria-label="Booking form">
+            <h3>Book Your Visit</h3>
+            <form id="myForm">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your Name" required />
+    <small id="nameError" class="error"></small>
+
+    <label for="date">Visit Date:</label>
+    <input type="date" id="date" name="date" required />
+    <small id="dateError" class="error"></small>
+
+    <label for="tickets">Number of Tickets:</label>
+    <input type="number" id="tickets" name="tickets" min="1" max="20" value="1" required />
+    <small id="ticketError" class="error"></small>
+
+    <a class="booknow" href="bookingthanku.html" onclick="return validateForm()">Book Now</a>
+</form>
+            <br>
+            <h4>Park Timings</h4>
+            <p><strong>Monday - Sunday:</strong> 9:00 AM to 6:00 PM</p>
+        </div>
+    </section>
+
+ <!-- Location Map -->
+    <section id="location-map">
+        <h2>Sanjalika Location Map</h2>
+        <iframe
+            title="Sanjalika Water Park Location"
+            src="https://maps.google.com/maps?q=water%20park&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen>
+        </iframe>
+    </section>
+<br>
+    <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="./img/Sanjalika Water Park logo.png" alt="Sanjalika Water Park Logo">
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-column">
+          <h3>Important Links</h3>
+          <ul>
+            <li><a href="#rates">Rates & Hours</a></li>
+            <li><a href="#">Attraction</a></li>
+            <li><a href="#">Student Reservation</a></li>
+            <li><a href="#">Plan Your Visit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Student Research</a></li>
+            <li><a href="#">Corporate Reservation</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column contact">
+          <h3>Contact</h3>
+          <ul>
+            <li><i class="fa fa-envelope"></i> info@sanjalikawaterpark.com.pk</li>
+            <li><i class="fa fa-phone"></i> 0300-0222106</li>
+          </ul>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Sanjalika Water Park – All Rights Reserved. Designed by <a href="#">Abdul Hadi</a></p>
+    </div>
+  </footer>
+<script src="./java/bookingform.js"></script>
+  </body>
+</html>
